@@ -1,0 +1,278 @@
+(footprint "BLE Antenna"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "BLE MIFA Antenna from Cypress AN91445 Doc")
+	(tags "ble pcb antenna mifa")
+	(property "Reference" "REF**"
+		(at 0 -16.25 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6d311f9d-0710-496d-92c3-f943cfed0ab7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "BLE Antenna"
+		(at 0 -14.75 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6e754773-83b4-4710-a7b8-4c3b8c2f6500")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/cross-divisions/42/infineon-an91445-antenna-design-and-rf-layout-guidelines-applicationnotes-en.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a678293-b284-4d09-9ee6-c44d6a395f7c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "BLE MIFA Antenna from Cypress AN91445 Doc"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9e247ccc-dad3-4b2f-9477-59bb7eaaf0d9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_bom)
+	(fp_poly
+		(pts
+			(xy -0.254 -7.112) (xy 0.254 -7.112) (xy 0.254 0) (xy -0.254 0)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "834a148f-858c-4caf-a2f9-0bbf1a4dd64c")
+	)
+	(fp_poly
+		(pts
+			(xy -0.254 -7.112) (xy 1.397 -7.112) (xy 1.397 -6.604) (xy -0.254 -6.604)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "fdd7da89-9ecc-445e-bc72-e5d6436f5507")
+	)
+	(fp_poly
+		(pts
+			(xy -0.254 -0.762) (xy 6.6802 -0.762) (xy 6.6802 -1.27) (xy -0.254 -1.27)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "de1e8957-2c1a-4dc7-90da-9927bae156fb")
+	)
+	(fp_poly
+		(pts
+			(xy 0.889 -7.112) (xy 1.397 -7.112) (xy 1.397 -2.794) (xy 0.889 -2.794)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "7cc57a58-826d-4002-b23f-536fdb7ddef1")
+	)
+	(fp_poly
+		(pts
+			(xy 0.889 -3.302) (xy 2.54 -3.302) (xy 2.54 -2.794) (xy 0.889 -2.794)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "59d029d1-66cc-4c96-b328-2e82956146e5")
+	)
+	(fp_poly
+		(pts
+			(xy 2.032 -7.112) (xy 2.54 -7.112) (xy 2.54 -2.794) (xy 2.032 -2.794)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "d5eb761e-905c-4557-bce1-3a1744cbec53")
+	)
+	(fp_poly
+		(pts
+			(xy 2.032 -7.112) (xy 3.683 -7.112) (xy 3.683 -6.604) (xy 2.032 -6.604)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "34c5d583-830e-4036-9d37-d941e0dea9e3")
+	)
+	(fp_poly
+		(pts
+			(xy 3.175 -7.112) (xy 3.683 -7.112) (xy 3.683 -2.794) (xy 3.175 -2.794)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "46cd12f0-5b74-4433-8b2d-19559f1904ff")
+	)
+	(fp_poly
+		(pts
+			(xy 3.175 -3.302) (xy 4.826 -3.302) (xy 4.826 -2.794) (xy 3.175 -2.794)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "008aee3c-be68-47db-9ab7-24305ea9c284")
+	)
+	(fp_poly
+		(pts
+			(xy 4.318 -7.112) (xy 4.826 -7.112) (xy 4.826 -2.794) (xy 4.318 -2.794)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "c28e029c-175a-466d-a09c-74332ba8bdd6")
+	)
+	(fp_poly
+		(pts
+			(xy 4.318 -7.112) (xy 5.969 -7.112) (xy 5.969 -6.604) (xy 4.318 -6.604)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "bc18d008-00cb-43b9-a5b0-1ee5db7296a4")
+	)
+	(fp_poly
+		(pts
+			(xy 5.461 -7.112) (xy 5.969 -7.112) (xy 5.969 -2.794) (xy 5.461 -2.794)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "38fa6fc9-258b-4e86-a11e-92eb5bf282e3")
+	)
+	(fp_poly
+		(pts
+			(xy 5.461 -3.302) (xy 7.112 -3.302) (xy 7.112 -2.794) (xy 5.461 -2.794)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "74a35bcb-a643-44ad-8f44-80ef4d7ea95b")
+	)
+	(fp_poly
+		(pts
+			(xy 6.604 -7.112) (xy 7.112 -7.112) (xy 7.112 -2.794) (xy 6.604 -2.794)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "03bb8619-a20c-4169-9935-c2ff49df7b1b")
+	)
+	(fp_poly
+		(pts
+			(xy 6.604 -7.112) (xy 10.795 -7.112) (xy 10.795 -6.604) (xy 6.604 -6.604)
+		)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Cu")
+		(uuid "4ca81152-6c54-44ea-a302-a472e8b80f35")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -13.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "09898e26-ddd9-43e2-b9dd-fe01abcc39a9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0 0.25)
+		(size 0.508 0.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b60a7f70-7c28-4da5-9e8a-1d608377deef")
+	)
+	(pad "2" thru_hole circle
+		(at 6.412504 -1.022848)
+		(size 0.381 0.381)
+		(drill 0.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ee8d733f-f402-4a10-ba31-87d2aa24ee2f")
+	)
+	(group ""
+		(uuid "3fac7c20-0110-4e49-b2fd-df1721f0711f")
+		(members "008aee3c-be68-47db-9ab7-24305ea9c284" "03bb8619-a20c-4169-9935-c2ff49df7b1b"
+			"34c5d583-830e-4036-9d37-d941e0dea9e3" "38fa6fc9-258b-4e86-a11e-92eb5bf282e3"
+			"46cd12f0-5b74-4433-8b2d-19559f1904ff" "4ca81152-6c54-44ea-a302-a472e8b80f35"
+			"59d029d1-66cc-4c96-b328-2e82956146e5" "74a35bcb-a643-44ad-8f44-80ef4d7ea95b"
+			"7cc57a58-826d-4002-b23f-536fdb7ddef1" "834a148f-858c-4caf-a2f9-0bbf1a4dd64c"
+			"bc18d008-00cb-43b9-a5b0-1ee5db7296a4" "c28e029c-175a-466d-a09c-74332ba8bdd6"
+			"d5eb761e-905c-4557-bce1-3a1744cbec53" "de1e8957-2c1a-4dc7-90da-9927bae156fb"
+			"fdd7da89-9ecc-445e-bc72-e5d6436f5507"
+		)
+	)
+	(embedded_fonts no)
+)
